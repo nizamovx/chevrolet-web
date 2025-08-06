@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chevrolet UK Official Website - The New Chevrolet</title>
+    
+    <link href="https://fonts.googleapis.com/css?family=Roboto:400,700&display=swap" rel="stylesheet">
+   
+    <link rel="stylesheet" href="style.css">
+    <script>
+        // Wait for DOM to be fully loaded before attaching event listeners
+        document.addEventListener('DOMContentLoaded', function () {
+            // Dropdown menu toggle logic
+            document.querySelectorAll('.dropdown > a').forEach(function (btn) {
+                btn.addEventListener('click', function (e) {
+                    e.preventDefault();
+                    var parent = btn.parentElement;
+                    var isOpen = parent.classList.contains('open');
+                    // Close all open dropdowns before opening the selected one
+                    document.querySelectorAll('.dropdown.open').forEach(function (d) {
+                        d.classList.remove('open');
+                    });
+                    // Toggle dropdown open state
+                    if (!isOpen) parent.classList.add('open');
+                });
+            });
+            // Close dropdowns when clicking outside
+            document.addEventListener('click', function (e) {
+                if (!e.target.closest('.dropdown')) {
+                    document.querySelectorAll('.dropdown.open').forEach(function (d) {
+                        d.classList.remove('open');
+                    });
+                }
+            });
+        });
+    </script>
+</head>
+
+<body>
+    <div class="container">
+        <!-- Main navigation bar -->
+        <nav class="navbar">
+            <!-- Logo section -->
+            <div class="navbar-logo">
+                <img src="images/сhevrolet_PNG161.png" alt="Chevrolet Logo" style="height:48px;">
+            </div>
+            <!-- Navigation menu with dropdowns -->
+            <div class="navbar-menu">
+                <!-- Models & Configurator dropdown -->
+                <div class="dropdown">
+                    <a href="#">
+                        All Models & Configurator
+                        <!-- Dropdown arrow icon (SVG) -->
+                        <svg style="width:14px;height:14px;vertical-align:middle;fill:#fff;" viewBox="0 0 20 20">
+                            <path d="M5.5 8l4.5 4.5L14.5 8" stroke="#fff" stroke-width="2" fill="none"
+                                stroke-linecap="round" />
+                        </svg>
+                    </a>
+                    <div class="dropdown-content">
+                        <a href="#">SUV</a>
+                        <a href="#">Sedan</a>
+                        <a href="#">Truck</a>
+                        <a href="#">Sports</a>
+                    </div>
+                </div>
+                <!-- Electric models dropdown -->
+                <div class="dropdown">
+                    <a href="#">
+                        Electric
+                        <svg style="width:14px;height:14px;vertical-align:middle;fill:#fff;"
+                            viewBox="0 0 20 20">
+                            <path d="M5.5 8l4.5 4.5L14.5 8" stroke="#fff" stroke-width="2" fill="none"
+                                stroke-linecap="round" />
+                        </svg>
+                    </a>
+                    <div class="dropdown-content">
+                        <a href="#">Bolt EV</a>
+                        <a href="#">Blazer EV</a>
+                    </div>
+                </div>
+                <!-- Shop Online dropdown -->
+                <div class="dropdown">
+                    <a href="#">
+                        Shop Online
+                        <svg style="width:14px;height:14px;vertical-align:middle;fill:#fff;"
+                            viewBox="0 0 20 20">
+                            <path d="M5.5 8l4.5 4.5L14.5 8" stroke="#fff" stroke-width="2" fill="none"
+                                stroke-linecap="round" />
+                        </svg>
+                    </a>
+                    <div class="dropdown-content">
+                        <a href="#">Accessories</a>
+                        <a href="#">Parts</a>
+                    </div>
+                </div>
+                <!-- More Chevrolet dropdown -->
+                <div class="dropdown">
+                    <a href="#">
+                        More CHEVROLET
+                        <svg style="width:14px;height:14px;vertical-align:middle;fill:#fff;"
+                            viewBox="0 0 20 20">
+                            <path d="M5.5 8l4.5 4.5L14.5 8" stroke="#fff" stroke-width="2" fill="none"
+                                stroke-linecap="round" />
+                        </svg>
+                    </a>
+                    <div class="dropdown-content">
+                        <a href="#">About</a>
+                        <a href="#">Contact</a>
+                    </div>
+                </div>
+            </div>
+            <!-- User action icons (Account, Cart, Favorites, Location) -->
+            <div class="navbar-icons">
+                <img src="images/user-round.svg" alt="Account" title="Account" style="height:24px;">
+                <img src="images/shopping-cart.svg" alt="Cart" title="Cart" style="height:24px;">
+                <img src="images/heart.svg" alt="Favorites" title="Favorites" style="height:24px;">
+                <img src="images/map-pin.svg" alt="Location" title="Location" style="height:24px;">
+            </div>
+        </nav>
+        <!-- Hero banner section -->
+        <section class="banner">
+            <div class="banner-content">
+                <div style="font-size:1.1rem;letter-spacing:0.2em;">THE</div>
+                <div class="banner-title">iX</div>
+                <div class="banner-subtitle">The New Chevrolet iX</div>
+                <div class="banner-buttons">
+                    <a href="#" class="btn-primary">Build & Price</a>
+                    <a href="#" class="btn-secondary">Discover now</a>
+                </div>
+            </div>
+        </section>
+    </div>
+</body>
+
+</html>

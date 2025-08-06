@@ -1,0 +1,362 @@
+/* Icon styles */
+.icon {
+    height: 22px;
+    width: 22px;
+    vertical-align: middle;
+    margin-left: 6px;
+    transition: height 0.18s, width 0.18s;
+}
+
+/* Responsive styles for mobile screens */
+@media (max-width: 600px) {
+    /* Footer adjustments for mobile */
+    .footer {
+        position: fixed;
+        left: 0;
+        bottom: 0;
+        width: 100vw;
+        min-height: 56px;
+        padding: 0 12px;
+        font-size: 1rem;
+        border-radius: 0;
+        box-shadow: 0 -2px 16px 0 rgba(0, 0, 0, 0.08);
+        z-index: 100;
+    }
+
+    /* Container spacing for mobile */
+    .container {
+        margin-bottom: 80px;
+    }
+
+    /* Navbar menu layout for mobile */
+    .navbar-menu {
+        flex-direction: column;
+        align-items: center;
+        gap: 8px;
+        margin-left: 0;
+        width: 100%;
+        padding-top: 8px;
+    }
+
+    /* Navbar menu link styles for mobile */
+    .navbar-menu a {}
+
+    .navbar-menu a:hover {}
+
+    /* Navbar menu link hover effect for mobile */
+    .navbar-menu a:hover svg {
+        background: #fff;
+        fill: #111;
+        border-radius: 4px;
+        transition: background 0.22s, fill 0.22s;
+        background: #ffd600;
+        color: #222;
+        box-shadow: 0 4px 18px 0 rgba(255, 214, 0, 0.18);
+        border-radius: 8px;
+        outline: 2px solid #ffd600;
+        transition: background 0.22s, color 0.22s, box-shadow 0.22s, outline 0.22s;
+    }
+}
+
+/* Navbar menu link hover effect */
+.navbar-menu a:hover {
+    background: #fff;
+    color: #111;
+    box-shadow: 0 4px 18px 0 rgba(0, 0, 0, 0.13);
+    transition: background 0.22s, color 0.22s, box-shadow 0.22s;
+}
+
+/* Footer section styles */
+.footer {
+    width: 100%;
+    min-height: 80px;
+    background: #fff;
+    color: #222;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.1rem;
+    font-weight: 500;
+    box-shadow: 0 -2px 16px 0 rgba(0, 0, 0, 0.08);
+    margin-top: 40px;
+    border-radius: 0 0 18px 18px;
+}
+
+/* Footer bar styles */
+.footer-bar {
+    width: 100%;
+    height: 64px;
+    background: #fff;
+    position: fixed;
+    left: 0;
+    bottom: 0;
+    z-index: 100;
+    box-shadow: 0 -2px 16px 0 rgba(0, 0, 0, 0.08);
+}
+
+/* Body styles */
+body {
+    margin: 0;
+    font-family: 'Roboto', Arial, sans-serif;
+    background: url('images/060616-transformers-bumble-bee-hero.webp') center/cover no-repeat, #111;
+    color: #fff;
+    min-height: 100vh;
+    position: relative;
+}
+
+/* Main container styles */
+.container {
+    max-width: 1300px;
+    margin: 0 auto;
+    padding: 0 32px;
+    background: rgba(0, 0, 0, 0.02);
+    border-radius: 18px;
+    box-shadow: 0 2px 32px 0 rgba(0, 0, 0, 0.08);
+    margin-bottom: 80px;
+}
+
+/* Body background overlay */
+body::before {
+    content: "";
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 55vw;
+    height: 100vh;
+    background: linear-gradient(to right, rgba(0, 0, 0, 0.93) 0%, rgba(0, 0, 0, 0.45) 70%, rgba(0, 0, 0, 0) 100%);
+    z-index: -1;
+    pointer-events: none;
+}
+
+/* Navbar styles */
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    padding: 20px 40px;
+    background: none;
+    position: relative;
+    width: 85%;
+    margin: 0 auto;
+}
+
+/* Navbar bottom border */
+.navbar::after {
+    content: "";
+    position: absolute;
+    left: 4%;
+    bottom: 0;
+    width: 93%;
+    height: 1px;
+    background: #fff;
+}
+
+/* Navbar logo styles */
+.navbar-logo {
+    display: flex;
+    align-items: center;
+}
+
+.navbar-logo img {
+    height: 48px;
+    margin-right: 8px;
+}
+
+/* Navbar menu styles */
+.navbar-menu {
+    display: flex;
+    gap: 2px;
+    flex-wrap: wrap;
+    margin-left: 25px;
+}
+
+/* Navbar menu link styles */
+.navbar-menu a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 1.00rem;
+    position: relative;
+    padding: 6px 10px;
+    border-radius: 4px;
+    transition: background 0.28s cubic-bezier(.4, 0, .2, 1), color 0.28s cubic-bezier(.4, 0, .2, 1), box-shadow 0.28s cubic-bezier(.4, 0, .2, 1), border-radius 0.28s cubic-bezier(.4, 0, .2, 1), outline 0.28s cubic-bezier(.4, 0, .2, 1);
+}
+
+/* Navbar menu link hover transition */
+.navbar-menu a:hover {
+    transition: background 0.22s, color 0.22s, box-shadow 0.22s;
+}
+
+/* Dropdown menu styles */
+.dropdown {
+    position: relative;
+    display: inline-block;
+}
+
+/* Dropdown content styles */
+.dropdown-content {
+    display: none;
+    position: absolute;
+    left: 0;
+    top: 100%;
+    background: #222;
+    min-width: 180px;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+    z-index: 10;
+    border-radius: 6px;
+    overflow: hidden;
+}
+
+/* Show dropdown when open */
+.dropdown.open .dropdown-content {
+    display: block;
+}
+
+/* Dropdown link styles */
+.dropdown-content a {
+    color: #fff;
+    padding: 12px 16px;
+    text-decoration: none;
+    display: block;
+    background: none;
+    border-radius: 0;
+    transition: background 0.2s, color 0.2s;
+}
+
+/* Navbar icons styles */
+.navbar-icons {
+    display: flex;
+    gap: 24px;
+    align-items: center;
+    margin-left: auto;
+}
+
+.navbar-icons img {
+    height: 28px;
+    width: 28px;
+    object-fit: contain;
+    display: inline-block;
+    vertical-align: middle;
+    filter: brightness(0) invert(1);
+    transition: transform 0.2s, box-shadow 0.2s;
+    cursor: pointer;
+}
+
+/* Navbar icons hover effect */
+.navbar-icons img:hover {
+    transform: scale(1.18);
+    box-shadow: 0 2px 12px 0 rgba(0, 0, 0, 0.18);
+    background: none !important;
+}
+
+/* Banner section styles */
+.banner {
+    position: relative;
+    width: 100%;
+    height: 480px;
+    background: url('https://www.chevrolet.com/content/dam/chevrolet/na/us/english/index/vehicles/2024/cars/corvette-z06/mov/01-images/2024-corvette-z06-masthead-01.jpg?imwidth=1200') center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    border-radius: 18px;
+}
+
+/* Banner content styles */
+.banner-content {
+    position: absolute;
+    left: 60px;
+    top: 50%;
+    transform: translateY(-50%);
+    background: none;
+    padding: 40px 32px;
+    border-radius: 0;
+}
+
+/* Banner title styles */
+.banner-title {
+    font-size: 10rem;
+    font-weight: 900;
+    letter-spacing: 0.22em;
+    margin-bottom: 12px;
+    line-height: 1.02;
+    text-transform: uppercase;
+}
+
+/* Banner subtitle styles */
+.banner-subtitle {
+    font-size: 1.5rem;
+    margin-bottom: 32px;
+}
+
+/* Banner buttons container */
+.banner-buttons {
+    display: flex;
+    gap: 20px;
+}
+
+/* Banner button styles */
+.banner-buttons a {
+    padding: 14px 32px;
+    border-radius: 6px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    text-decoration: none;
+    transition: background 0.2s;
+}
+
+/* Primary button styles */
+.btn-primary {
+    background: #005baa;
+    color: #fff;
+}
+
+/* Primary button hover effect */
+.btn-primary:hover {
+    background: #003e7e;
+}
+
+/* Secondary button styles */
+.btn-secondary {
+    background: transparent;
+    color: #fff;
+    border: 2px solid #fff;
+}
+
+/* Secondary button hover effect */
+.btn-secondary:hover {
+    background: #fff;
+    color: #111;
+}
+
+/* Responsive styles for tablets */
+@media (max-width: 900px) {
+    .banner-content {
+        left: 20px;
+        padding: 24px 12px;
+    }
+
+    .banner-title {
+        font-size: 2.5rem;
+    }
+}
+
+/* Responsive styles for mobile screens */
+@media (max-width: 600px) {
+    .navbar {
+        flex-direction: column;
+        padding: 12px 8px;
+    }
+
+    .banner {
+        height: 260px;
+    }
+
+    .banner-content {
+        left: 8px;
+        padding: 12px 6px;
+    }
+
+    .banner-title {
+        font-size: 1.5rem;
+    }
+}
